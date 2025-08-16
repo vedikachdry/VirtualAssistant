@@ -1,0 +1,8 @@
+# Default ignored files
+/../../VirtualAssistant /.idea/shelf/
+/../../VirtualAssistant /.idea/workspace.xml
+# Editor-based HTTP Client requests
+/../../VirtualAssistant /.idea/httpRequests/
+# Datasource local storage ignored files
+/../../VirtualAssistant /.idea/dataSources/
+/../../VirtualAssistant /.idea/dataSources.local.xml
